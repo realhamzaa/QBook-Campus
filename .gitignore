@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+node_modules/
+.next/
+vendor/
+*.tsbuildinfo
+*.pem
+*.key
+*.pdf
+uploads/**
+!uploads/**/
+!uploads/**/.gitignore
+cache/*
+!cache/.htaccess
