@@ -12,7 +12,7 @@ A Next.js implementation of an Arabic course library. Students can search for a 
 | [Search route](app/api/search/route.ts) | [Upload route](app/api/upload/route.ts) |
 | [Course view](app/course/%5Bid%5D/page.tsx) | [Object storage](lib/r2.ts) |
 
-[Database access](lib/db.ts), [environment checks](lib/env.ts) and [authentication](lib/auth.ts) live outside the page components. Compare the routes with the [PHP edition](https://github.com/realhamzaa/QBook-Web).
+[Database access](lib/db.ts), [environment checks](lib/env.ts) and [authentication](lib/auth.ts) live outside the page components. The search route returns approved courses, while the upload route checks the publisher’s session before accepting material.
 
 ## Local setup
 
